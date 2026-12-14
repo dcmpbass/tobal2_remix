@@ -1,0 +1,15 @@
+{
+  "game": "Tobal 2",
+  "system": "PS1",
+  "type": "decomp",
+  "project": "tobal2_remix",
+  "status": "exploring",
+  "approach": "Recover readable source and compare compiled functions against the original program.",
+  "notes": "Snapshot 2026-12-14: 1,509/2,184 rows marked matched; 241,428/723,096 recorded bytes (33.39%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Documentation-only staging; public source or a release is needed for listing.",
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "original": {
+    "serial": "SLPM-86033",
+    "region": "Japan",
+    "sha1": "0d7c9eafce3f8b6d86c908c64d87066ddbd1073b"
+  }
+}
